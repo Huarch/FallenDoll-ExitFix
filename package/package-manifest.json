@@ -1,7 +1,7 @@
 {
   "mod_name": "fd_exit_fix",
   "version": "1.0",
-  "main_sha256": "a4a19ab6ca677f08a237f6c6f62d03e191d6071d9ea2c4112b15664e52d2f2ee",
+  "main_sha256": "90d9eb593aa4c0ea7fe0b786da099e0d4472436a1874522273153d61210636c8",
   "dll_sha256": "7dc2ac5b56f8e9c5c6e7b98eb7e386e6cc92cea9d677a063e8ea16c1986b8b2a",
   "runtime_verified": true,
   "desktop_verified": true,

@@ -21,7 +21,7 @@ manifest={'mod_name':MOD,'version':VERSION,
                                 'vr':'not separately verified'},
           'desktop_exit_seconds_estimate':1.210582,
           'desktop_exit_seconds_bounds':[0.915355,1.519772]}
-(PACKAGE/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8')
+(PACKAGE/'package-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n',encoding='utf-8',newline='\n')
 dist=ROOT/'dist';dist.mkdir(exist_ok=True)
 archive=dist/f'{NAME}-Playtest-v{VERSION}.zip'
 with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
