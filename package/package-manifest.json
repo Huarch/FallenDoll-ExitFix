@@ -1,0 +1,18 @@
+{
+  "mod_name": "fd_exit_fix",
+  "version": "1.0",
+  "main_sha256": "a4a19ab6ca677f08a237f6c6f62d03e191d6071d9ea2c4112b15664e52d2f2ee",
+  "dll_sha256": "7dc2ac5b56f8e9c5c6e7b98eb7e386e6cc92cea9d677a063e8ea16c1986b8b2a",
+  "runtime_verified": true,
+  "desktop_verified": true,
+  "vr_verified": false,
+  "verification_basis": {
+    "desktop": "one manually launched normal exit and user confirmation",
+    "vr": "not separately verified"
+  },
+  "desktop_exit_seconds_estimate": 1.210582,
+  "desktop_exit_seconds_bounds": [
+    0.915355,
+    1.519772
+  ]
+}
